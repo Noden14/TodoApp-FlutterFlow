@@ -602,7 +602,7 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                             16.0, 0.0, 16.0, 0.0),
                         iconPadding:
                             EdgeInsetsDirectional.fromSTEB(0.0, 0.0, 0.0, 0.0),
-                        color: FlutterFlowTheme.of(context).primary,
+                        color: Color(0xFF45A55C),
                         textStyle: FlutterFlowTheme.of(context)
                             .labelMedium
                             .override(
